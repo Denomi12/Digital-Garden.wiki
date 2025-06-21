@@ -172,8 +172,25 @@ Nad mrežo vrta se avtomatsko prikazuje statistika o posajenih vrtninah in razme
 
 ![statistics](https://github.com/user-attachments/assets/0bbf79b2-2870-4793-9f94-2261d3044a2e)
 
-### 5. 
+### 5. Seznam vrtov
+
+V zavihku ```Gardens``` ima uporabnik hiter dostop do urejanja svojih vrtov.
+
+![gardens](https://github.com/user-attachments/assets/6ea496c1-a842-4fef-87ec-435ed3c7089a)
 
 
+### 6. Zemljevid vrtov in trgovin
+
+V zavihku ```Map``` ima uporabnik pregled nad svojimi vrtovi na zemljevidu ter prikaz trgovin z orodjem in vrtnarskimi pripomočki.
+
+![map](https://github.com/user-attachments/assets/3ed3f3a8-4a4d-415f-a019-ad24388dc51c)
+
+
+### 7. Forum 
+
+V zavihku ```Forum``` lahko uporabnik bere vprašanja in komentarje drugih uporabnikov. Objave lahko ocenjuje in dodaja komentarje. Lahko tudi zastavi svoje vprašanje s klikom na ```Ask question```. V tem zavihku ima dostop tudi do klepetalnika z umetno inteligenco (bot), ki odgovarja na vprašanja o vrtnarjenju. Dobljen odgovor lahko tudi deli z drugimi uporabniki.
+
+![image](https://github.com/user-attachments/assets/54ed03d1-806f-4003-ad40-e30e93ba685c)
+![image](https://github.com/user-attachments/assets/238a94a5-bc9c-49a5-8e7f-fdf201919e9b)
 
 
