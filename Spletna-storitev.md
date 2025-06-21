@@ -161,3 +161,9 @@ npm run dev
 
 - Privzeti API base URL med razvojem je: `http://localhost:3001`
 - Vsi endpointi sprejemajo zahtevke in vračajo odgovore v **JSON** formatu.
+
+---
+
+## 2. Primeri uporabe
+
+### 1. 
