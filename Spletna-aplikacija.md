@@ -62,14 +62,14 @@ Digitalni vrt je spletna aplikacija za načrtovanje in spremljanje domačih vrto
 - **MongoDB Atlas** račun _(ali lokalna namestitev MongoDB)_
 
 
-### 1 Kloniranje projekta
+### 1. Kloniranje projekta
 
 ```bash
 git clone https://github.com/Denomi12/Digital-Garden.git
 cd Digital-Garden
 ```
 
-### 2 Nastavitve okolja
+### 2. Nastavitve okolja
 
 Kopiraj predloge `.env` datotek:
 
