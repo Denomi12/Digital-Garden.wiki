@@ -4,7 +4,7 @@
 
 ---
 
-## PROJEKTNE SPECIFIKACIJE
+## Projektne specifikacije
 
 **Struktura repozitorija**
 ```
