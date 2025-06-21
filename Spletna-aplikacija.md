@@ -54,7 +54,7 @@ Digitalni vrt je spletna aplikacija za načrtovanje in spremljanje domačih vrto
 
 ## 2. Navodila za namestitev
 
-### 2.0 Zahteve pred namestitvijo
+### Zahteve pred namestitvijo
 
 - [Git](https://git-scm.com/)
 - [Node.js](https://nodejs.org/)
@@ -62,14 +62,14 @@ Digitalni vrt je spletna aplikacija za načrtovanje in spremljanje domačih vrto
 - **MongoDB Atlas** račun _(ali lokalna namestitev MongoDB)_
 
 
-### 2.1 Kloniranje projekta
+### 1 Kloniranje projekta
 
 ```bash
 git clone https://github.com/Denomi12/Digital-Garden.git
 cd Digital-Garden
 ```
 
-### 2.2 Nastavitve okolja
+### 2 Nastavitve okolja
 
 Kopiraj predloge `.env` datotek:
 
@@ -95,7 +95,7 @@ Uredi datoteko ./frontend/.env po naslednjem vzorcu:
     VITE_API_BACKEND_URL=http://localhost:3001
     ```
 
-### 2.3. Namestitev odvisnosti
+### 3. Namestitev odvisnosti
 
 ```bash
 cd backend
@@ -105,7 +105,7 @@ cd ../frontend
 npm install
 ```
 
-### 2.4. Zagon aplikacije
+### 4. Zagon aplikacije
 
 V dveh ločenih terminalih
 
@@ -125,7 +125,7 @@ npm run dev
 
 Aplikacija dostopna na naslovu: `localhost:5173`
 
-### 2.5. Zagon aplikacije (Docker)
+### 5. Zagon aplikacije (Docker)
 
 Zagon kontajnerizirane aplikacije z uporabo Docker:
 
