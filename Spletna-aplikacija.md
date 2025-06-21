@@ -1,32 +1,32 @@
 # Digitalni vrt - spletna aplikacija
 
-### 1.1 Namen projekta
+## 1.1 Namen projekta
 
 Digitalni vrt je spletna aplikacija za načrtovanje in spremljanje domačih vrtov. Uporabnikom omogoča ustvarjanje digitalnega dvojčka svojega vrta, vizualizacijo zasaditev, sledenje rasti pridelkov ter komunikacijo s skupnostjo drugih vrtičkarjev z namenom izmenjevanja mnenj, nasvetov, izkušenj ter učenja dobrih vrtnarskih praks.
 
 ---
 
-### 1.2 Ciljne skupine uporabnikov
+## 1.2 Ciljne skupine uporabnikov
 
-#### Vrtičkarji začetniki
+### Vrtičkarji začetniki
 
 - Preprost vstop v svet vrtnarjenja (osnove, dobri/slabi sosedi, čas setve).
 - Uporaba intuitivnega vmesnika za načrtovanje gredic.
 
-#### Izkušeni vrtičkarji
+### Izkušeni vrtičkarji
 
 - Vizualno spremljanje in natančno načrtovanje vrtov
 - Komunikacija z drugimi uporabniki prek foruma.
 - Vremenska napoved in statistika zasaditev.
 
-#### Šole in organizacije
+### Šole in organizacije
 
 - Skupinsko upravljanje vrtov.
 - Pregledno beleženje posajenih rastlin.
 
 ---
 
-### 1.3 Funkcionalne zahteve
+## 1.3 Funkcionalne zahteve
 
 | Funkcionalnost                 | Opis                                                                 |
 | ------------------------------ | -------------------------------------------------------------------- |
@@ -39,7 +39,7 @@ Digitalni vrt je spletna aplikacija za načrtovanje in spremljanje domačih vrto
 | Seznam lokalnih trgovin        | Prikaz bližnjih trgovin s semeni in orodjem glede na lokacijo.       |
 | Avtentikacija uporabnikov      | Registracija, prijava, zaščiten dostop (JWT).                        |
 
-### 1.4 Sistemske zahteve
+## 1.4 Sistemske zahteve
 
 | Komponenta                | Tehnologija                      |
 | ------------------------- | -------------------------------- |
