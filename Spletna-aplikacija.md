@@ -54,7 +54,7 @@ Digitalni vrt je spletna aplikacija za načrtovanje in spremljanje domačih vrto
 
 ### 2. Navodila za namestitev
 
-#### 2.0 Zahteve pred namestitvijo
+##### 2.0 Zahteve pred namestitvijo
 
 - [Git](https://git-scm.com/)
 - [Node.js](https://nodejs.org/)
