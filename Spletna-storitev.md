@@ -25,7 +25,7 @@ Spletna storitev aplikacije Digitalni vrt je zgrajen z uporabo **Express.js** in
 
 ---
 
-#### **Končne točke spletnega API-ja:** 
+#### **Končne točke spletnega API-ja** 
 
 **Avtentikacija uporabnikov (`/user`)**
 
