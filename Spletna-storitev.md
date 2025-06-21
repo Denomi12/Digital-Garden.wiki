@@ -27,7 +27,7 @@ Spletna storitev aplikacije Digitalni vrt je zgrajen z uporabo **Express.js** in
 
 #### **Končne točke spletnega API-ja:** 
 
-#### Avtentikacija uporabnikov (`/user`)
+**Avtentikacija uporabnikov (`/user`)**
 
 | Metoda | Pot            | Opis                                        | Avtentikacija |
 | ------ | -------------- | ------------------------------------------- | ------------- |
@@ -43,7 +43,7 @@ Spletna storitev aplikacije Digitalni vrt je zgrajen z uporabo **Express.js** in
 
 ---
 
-#### Vrtovi (`/garden`)
+**Vrtovi (`/garden`)**
 
 | Metoda | Pot                        | Opis                              | Avtentikacija |
 | ------ | -------------------------- | --------------------------------- | ------------- |
@@ -55,7 +55,7 @@ Spletna storitev aplikacije Digitalni vrt je zgrajen z uporabo **Express.js** in
 
 ---
 
-#### Rastline (`/crop`)
+**Rastline (`/crop`)**
 
 | Metoda | Pot          | Opis                           | Avtentikacija |
 | ------ | ------------ | ------------------------------ | ------------- |
@@ -67,7 +67,7 @@ Spletna storitev aplikacije Digitalni vrt je zgrajen z uporabo **Express.js** in
 
 ---
 
-#### OpenAI API (`/generate`)
+**OpenAI API (`/generate`)**
 
 | Metoda | Pot              | Opis                                | Avtentikacija |
 | ------ | ---------------- | ----------------------------------- | ------------- |
@@ -76,7 +76,7 @@ Spletna storitev aplikacije Digitalni vrt je zgrajen z uporabo **Express.js** in
 
 ---
 
-#### Vprašanja (`/question`)
+**Vprašanja (`/question`)**
 
 | Metoda | Pot                     | Opis                                  | Avtentikacija |
 | ------ | ----------------------- | ------------------------------------- | ------------- |
@@ -89,7 +89,7 @@ Spletna storitev aplikacije Digitalni vrt je zgrajen z uporabo **Express.js** in
 
 ---
 
-#### Komentarji (`/comment`)
+**Komentarji (`/comment`)**
 
 | Metoda | Pot                    | Opis                                     | Avtentikacija |
 | ------ | ---------------------- | ---------------------------------------- | ------------- |
@@ -100,7 +100,7 @@ Spletna storitev aplikacije Digitalni vrt je zgrajen z uporabo **Express.js** in
 
 ---
 
-#### Trgovine (`/store`)
+**Trgovine (`/store`)**
 
 | Metoda | Pot       | Opis                   | Avtentikacija |
 | ------ | --------- | ---------------------- | ------------- |
