@@ -111,22 +111,22 @@ Spletna storitev aplikacije Digitalni vrt je zgrajen z uporabo **Express.js** in
 ### 1.4 Sistemske zahteve
 
 
-### Zahteve pred namestitvijo
+#### Zahteve pred namestitvijo
 
 - [Git](https://git-scm.com/)
 - [Node.js](https://nodejs.org/)
 - **MongoDB Atlas** račun _(ali lokalna namestitev MongoDB)_
 
-### Namestitev aplikacije
+#### Namestitev aplikacije
 
-### 1. Kloniranje projekta
+##### 1. Kloniranje projekta
 
 ```bash
 git clone https://github.com/Denomi12/Digital-Garden.git
 cd Digital-Garden
 ```
 
-### 2. Nastavitve okolja
+##### 2. Nastavitve okolja
 
 Kopiraj predloge `.env` datotek:
 
@@ -145,14 +145,14 @@ Uredi datoteko ./backend/.env po naslednjem vzorcu:
     OPENAI_API_KEY=your_api_key_here
     ```
 
-### 3. Namestitev odvisnosti
+##### 3. Namestitev odvisnosti
 
 ```bash
 cd backend
 npm install
 ```
 
-### 4. Zagon aplikacije
+##### 4. Zagon aplikacije
 
 ```bash
 cd backend
