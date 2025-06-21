@@ -1,5 +1,7 @@
 # Digitalni vrt - spletna aplikacija
 
+![image](https://github.com/user-attachments/assets/4a1944ba-825a-46bc-9433-0cf03f5c95bb)
+
 ## 1.1 Namen projekta
 
 Digitalni vrt je spletna aplikacija za načrtovanje in spremljanje domačih vrtov. Uporabnikom omogoča ustvarjanje digitalnega dvojčka svojega vrta, vizualizacijo zasaditev, sledenje rasti pridelkov ter komunikacijo s skupnostjo drugih vrtičkarjev z namenom izmenjevanja mnenj, nasvetov, izkušenj ter učenja dobrih vrtnarskih praks.
@@ -38,6 +40,9 @@ Digitalni vrt je spletna aplikacija za načrtovanje in spremljanje domačih vrto
 | Forum/skupnost                 | Uporabniki lahko objavljajo vprašanja in nasvete.                    |
 | Seznam lokalnih trgovin        | Prikaz bližnjih trgovin s semeni in orodjem glede na lokacijo.       |
 | Avtentikacija uporabnikov      | Registracija, prijava, zaščiten dostop (JWT).                        |
+
+
+![image](https://github.com/user-attachments/assets/20e9fac3-f726-4c1b-9724-9f18bc1ea31a)
 
 ## 1.4 Sistemske zahteve
 
@@ -133,4 +138,42 @@ Zagon kontajnerizirane aplikacije z uporabo Docker:
 docker-compose up
 ```
 
+![image](https://github.com/user-attachments/assets/0d624db8-59ac-4d1d-ba33-91f0e4d09d34)
+
+
 Aplikacija dostopna na naslovu: `localhost:5173`
+
+---
+ 
+## 3. Primeri uporabe
+
+### 1. Registracija uporabnika
+
+S klikom na gumb ```Register``` lahko uporabnik ustvari nov profil.
+![image](https://github.com/user-attachments/assets/6e3160f6-72c9-42af-8cd1-c8bc7591857c)
+![registration](https://github.com/user-attachments/assets/30e29b85-a94e-47d1-8665-341769449021)
+
+### 2. Kreiranje novega vrta
+
+Uporabnik v zavihku ```Map``` klikne na gumb ```Create new garden```. Na mapi nato izbere s klikom na želeno lokacijo in klikom na gumb ```Create your garden``` ustvari nov vrt.
+
+![garden creation](https://github.com/user-attachments/assets/b722db88-31e5-443f-837a-98eeb9400024)
+![garden editing](https://github.com/user-attachments/assets/8023538d-6f9a-44ef-9ccc-224c5959669f)
+
+### 3. Urejanje vrta
+
+S pomočjo grafičnega vmesnika uporabnik ureja svoj vrt. Z zelenimi gumbi okoli mreže vrta določa njegovo velikost. V meniju na desni strani izbira vrtne gradnike (greda, visoka greda, potka), na levem meniju pa je seznam rastlin. Z desnim klikom na mrežo dobi prikaz podrobnejših podatkov o pridelku, kjer lahko tudi spreminja datum sajenja in zalivanja.
+
+![garden editing](https://github.com/user-attachments/assets/9b088ddc-aada-4a23-94a9-30b68d966bbf)
+
+### 4. Statistika pridelkov
+
+Nad mrežo vrta se avtomatsko prikazuje statistika o posajenih vrtninah in razmerju elementov na vrtu.
+
+![statistics](https://github.com/user-attachments/assets/0bbf79b2-2870-4793-9f94-2261d3044a2e)
+
+### 5. 
+
+
+
+
